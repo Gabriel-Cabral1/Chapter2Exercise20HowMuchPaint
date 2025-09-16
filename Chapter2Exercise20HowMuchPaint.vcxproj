@@ -125,6 +125,9 @@
   <ItemGroup>
     <ClCompile Include="Chapter2Exercise20HowMuchPaint.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Chapter2Exercise20HowMuchPaint.h" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

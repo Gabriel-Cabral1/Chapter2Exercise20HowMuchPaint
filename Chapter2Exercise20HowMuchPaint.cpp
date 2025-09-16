@@ -1,20 +1,34 @@
-// Chapter2Exercise20HowMuchPaint.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
+/*
+ Project Name : Chapter 2 Exercise 20 How Much Paint
+ File Name : Chapter2Exercise20HowMuchPaint.cpp
+ Programmer : Gabriel Cabral
+ Date : 09/15/25
+ Requirements:
+340sqrtftpergallon
+how many gallons needed to cover 6ft high and 100 ft long
+*/
 
 #include <iostream>
+using namespace std;
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    std::cout << "A brand has a gallon of paint that covers 340 square feet." << endl;
+    std::cout << "You need to paint two coats of a fence that is 6 feet high and 100 feet long." << endl;
+
+    //variables
+    double height, length, coveragepergallon, numcoats, totalarea, hl, hl2;
+    
+    //math
+    height = 6;
+    length = 100;
+    numcoats = 2;
+    coveragepergallon = 340;
+    hl = height * length;
+    hl2 = hl * numcoats;
+    totalarea = hl2 / coveragepergallon;
+
+    std::cout << " The total amount of gallons needed is " << totalarea << endl;
+  
+    return 0;
 }
-
-// Run program: Ctrl + F5 or Debug > Start Without Debugging menu
-// Debug program: F5 or Debug > Start Debugging menu
-
-// Tips for Getting Started: 
-//   1. Use the Solution Explorer window to add/manage files
-//   2. Use the Team Explorer window to connect to source control
-//   3. Use the Output window to see build output and other messages
-//   4. Use the Error List window to view errors
-//   5. Go to Project > Add New Item to create new code files, or Project > Add Existing Item to add existing code files to the project
-//   6. In the future, to open this project again, go to File > Open > Project and select the .sln file
